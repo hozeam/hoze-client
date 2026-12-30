@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Hoze</title>
+<meta name="description" content="كل ألعاب Hoze بمكان واحد، لكمبيوتر ويندوز. All of Hoze’s games in one place, for Windows.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hoze">
+<meta property="og:title" content="Hoze">
+<meta property="og:description" content="كل ألعاب Hoze بمكان واحد، لكمبيوتر ويندوز. All of Hoze’s games in one place, for Windows.">
+<meta property="og:url" content="https://hozeam.github.io/hoze-client/">
+<meta property="og:image" content="https://hozeam.github.io/hoze-client/page/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HOZE. The O is a burning ring of light in front of a wall of screens.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hozeam.github.io/hoze-client/">
+<link rel="icon" type="image/png" href="page/icon.png">
+<link rel="apple-touch-icon" href="page/icon.png">
+<link rel="preload" as="font" type="font/woff2" href="page/inter.woff2" crossorigin>
+<script src="page/lang.js"></script>
+<link rel="stylesheet" href="page/page.css">
+</head>
+<body>
+<header>
+  <a class="mark" href="#top" dir="ltr">Hoze<i></i></a>
+  <button id="lang" type="button"><span lang="en">العربية</span><span lang="ar">English</span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wall" aria-hidden="true"></div>
+  <h1>Hoze</h1>
+  <div class="name" dir="ltr">
+    <b aria-hidden="true" class="h">H</b>
+    <span class="o">
+      <canvas id="light" aria-hidden="true"></canvas>
+      <a id="get" class="ring" href="https://github.com/hozeam/hoze-client/releases/latest/download/Hoze-Client-Windows.exe">
+        <span lang="en"><strong>Download</strong> for Windows</span>
+        <span lang="ar" dir="rtl"><strong>نزّل Hoze</strong> للويندوز</span>
+      </a>
+      <button id="send" class="ring" type="button">
+        <span lang="en"><strong>Send the link</strong> to my computer</span>
+        <span lang="ar" dir="rtl"><strong>ابعت الرابط</strong> لكمبيوترك</span>
+      </button>
+    </span>
+    <b aria-hidden="true" class="z">Z</b><b aria-hidden="true" class="e">E</b>
+  </div>
+  <div class="under">
+    <p class="say"><span lang="en">All of Hoze’s games, in one place.</span><span lang="ar">كل ألعاب Hoze بمكان واحد.</span></p>
+    <p class="meta at-computer"><span lang="en">Windows 10 or 11 <i></i> <span data-mb>110</span> MB <i></i> free</span><span lang="ar">ويندوز 10 أو 11 <i></i> <span data-mb>110</span> ميغا <i></i> ببلاش</span></p>
+    <div class="at-phone">
+      <p class="meta"><span lang="en">It runs on a Windows computer, not on this one. Send yourself the link and open it there.</span><span lang="ar">بيشتغل على كمبيوتر ويندوز، مش من هون. ابعت الرابط لحالك وافتحه هناك.</span></p>
+      <p class="ways">
+        <a href="https://wa.me/?text=https%3A%2F%2Fhozeam.github.io%2Fhoze-client%2F" target="_blank" rel="noopener"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a>
+        <a href="mailto:?subject=Hoze&amp;body=https%3A%2F%2Fhozeam.github.io%2Fhoze-client%2F"><span lang="en">E-mail</span><span lang="ar">إيميل</span></a>
+        <button id="copy" type="button"><span lang="en">Copy the link</span><span lang="ar">انسخ الرابط</span></button>
+        <a class="anyway" href="https://github.com/hozeam/hoze-client/releases/latest/download/Hoze-Client-Windows.exe"><span lang="en">Download it here anyway</span><span lang="ar">نزّله هون على كل حال</span></a>
+      </p>
+    </div>
+    <p id="told" role="status"></p>
+  </div>
+</section>
+
+<section class="steps" id="steps" aria-labelledby="t-steps">
+  <h2 id="t-steps"><span lang="en">Three small steps.</span><span lang="ar">تلت خطوات صغيرة.</span></h2>
+  <ol>
+    <li>
+      <div class="draw file" aria-hidden="true" dir="ltr">
+        <div class="slab"><span class="dot"></span><p>Hoze-Client-Windows.exe<small><span data-mb>110</span> MB</small></p></div>
+      </div>
+      <h3><span lang="en">Open the file</span><span lang="ar">افتح الملف</span></h3>
+      <p><span lang="en">It is in your downloads. If the browser holds it back, press the three dots beside it, then <q>Keep</q>.</span><span lang="ar">بتلاقيه بالتنزيلات. إذا المتصفح وقّفه، اكبس التلت نقط اللي جنبه وبعدين <q dir="ltr">Keep</q>.</span></p>
+    </li>
+    <li class="blue">
+      <div class="draw" aria-hidden="true" dir="ltr">
+        <div class="win one"><b>Windows protected your PC</b><p>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</p><u class="hit">More info</u><s>Don’t run</s></div>
+        <div class="win two"><b>Windows protected your PC</b><p>App: Hoze-Client-Windows.exe<br>Publisher: Unknown publisher</p><span class="btns"><s class="hit">Run anyway</s><s>Don’t run</s></span></div>
+      </div>
+      <h3><span lang="en">Windows asks, twice</span><span lang="ar">ويندوز بيسأل، مرتين</span></h3>
+      <p><span lang="en">In the blue window press <q>More info</q>, then <q>Run anyway</q>.</span><span lang="ar">بالشباك الأزرق اكبس <q dir="ltr">More info</q> وبعدين <q dir="ltr">Run anyway</q>.</span></p>
+      <p class="why"><span lang="en">Why it asks: Windows warns about every new app without a paid certificate, and Hoze has none. So run it only if the link came from Hoze or from a friend you trust.</span><span lang="ar">ليش بيسأل: ويندوز بينبّه من كل برنامج جديد ما معه شهادة مدفوعة، وHoze ما معه. فشغّله بس إذا الرابط وصلك من Hoze أو من رفيق بتثق فيه.</span></p>
+    </li>
+    <li>
+      <div class="draw app" aria-hidden="true"><div class="mini"><span class="ring small"><span lang="en">Get it</span><span lang="ar">نزّلها</span></span></div></div>
+      <h3><span lang="en">Press <q>Get it</q></span><span lang="ar">اكبس <q>نزّلها</q></span></h3>
+      <p><span lang="en">The game loads and you play. After that, an update loads only the part that changed.</span><span lang="ar">بتنزل اللعبة وبتلعب. وبعدها، التحديث بينزّل بس الجزء اللي تغيّر.</span></p>
+    </li>
+  </ol>
+</section>
+
+<section class="game bus" aria-labelledby="t-bus">
+  <div class="screen">
+    <img class="far" src="page/bus-far.webp" alt="" width="1600" height="900" loading="lazy">
+    <h2 id="t-bus"><span lang="en">The&nbsp;Last Bus</span><span lang="ar">آخر باص</span></h2>
+    <img class="near" src="page/bus.webp" alt="" width="1000" height="684" loading="lazy">
+  </div>
+  <p class="say"><span lang="en">Up to five friends, and a city where everybody is asleep.</span><span lang="ar">لحد خمس رفقات، بمدينة كل أهلها نايمين.</span></p>
+  <p class="meta"><span lang="en">In Arabic <i></i> <span data-size="last-bus">28</span> MB</span><span lang="ar">بالعربي <i></i> <span data-size="last-bus">28</span> ميغا</span></p>
+</section>
+
+<section class="game wedding" aria-labelledby="t-wed">
+  <div class="screen">
+    <img class="far" src="page/wedding-far.webp" alt="" width="1280" height="720" loading="lazy">
+    <h2 id="t-wed" lang="en" dir="ltr">Wedding Crashout</h2>
+    <img class="near" src="page/wedding.webp" alt="" width="1200" height="423" loading="lazy">
+  </div>
+  <p class="say"><span lang="en">You are invited to a wedding. Bring a gun.</span><span lang="ar">معزوم على عرس. جيب معك سلاح.</span></p>
+  <p class="meta"><span lang="en">Up to eight friends <i></i> in English</span><span lang="ar">لحد تمن رفقات <i></i> بالإنجليزي</span></p>
+</section>
+
+<section class="join" aria-labelledby="t-join">
+  <h2 id="t-join"><span lang="en">Your friend is already playing?</span><span lang="ar">رفيقك صار جوّا؟</span></h2>
+  <div class="pill" aria-hidden="true" dir="ltr"><span>hoze://join/last-bus/ABCD-1234</span><i></i><kbd>Enter</kbd></div>
+  <p class="say"><span lang="en">The game gives your friend an invite to send you. Open Hoze, paste it, press Enter. If you do not have the game yet, it loads first and then takes you in.</span><span lang="ar">اللعبة بتعطيه دعوة يبعتلك ياها. افتح Hoze، الصقها، واكبس Enter. وإذا اللعبة لسا مش عندك، بتنزل لحالها وبتدخّلك.</span></p>
+</section>
+</main>
+
+<footer>
+  <p><span lang="en">Made by Hoze, for friends.</span><span lang="ar">عملها Hoze لرفقاته.</span></p>
+  <a href="page/licenses.txt"><span lang="en">Licences of the fonts</span><span lang="ar">رخص الخطوط</span></a>
+</footer>
+<script src="page/page.js" defer></script>
+</body>
+</html>
