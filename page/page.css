@@ -171,3 +171,6 @@ html[lang=ar] .lost h1 { letter-spacing: 0 }
   @keyframes rise { from { transform: translateY(9%) } }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto } .pill i { animation: none } .ring { transition: none } }
+
+.mac { margin-top: 14px; line-height: 1.7 }
+.mac a { color: #f6f4f0; border-bottom: 1px solid #ff9e1f; font-weight: 600 }
